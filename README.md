@@ -2,7 +2,7 @@
 
 I'm Emilie, a senior product designer in Calgary.
 
-For years, if you asked me whether designers should learn to code, I would have said no. Then I met a designer who was pushing her own code, and I thought, "if she's doing this, why can't I?" After my first pull request, I felt like a proud kindergartener showing off my macaroni art 🥹
+For years, if you asked me whether designers should learn to code I would have said no. Then, not even a year ago I met a designer who was pushing her own code to production. It wasn't long before I thought, "if she's doing this, why can't I?" After my first pull request, I felt like a proud kindergartener showing off my macaroni art 🥹
 
 I'm still a designer, not a developer. I build with Claude Code, and this is where I share what I make.
 
